@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chat UI</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      background: #0f172a;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: Arial, sans-serif;
+    }
+
+    .chat-box {
+      width: 360px;
+      height: 520px;
+      background: #020617;
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .chat-header {
+      padding: 15px;
+      background: #1e293b;
+      text-align: center;
+      color: #38bdf8;
+      font-weight: bold;
+    }
+
+    .chat-body {
+      flex: 1;
+      padding: 15px;
+      overflow-y: auto;
+    }
+
+    .msg {
+      max-width: 70%;
+      padding: 10px;
+      margin-bottom: 10px;
+      border-radius: 10px;
+      font-size: 14px;
+    }
+
+    .msg.left {
+      background: #1e293b;
+      color: white;
+      align-self: flex-start;
+    }
+
+    .msg.right {
+      background: #38bdf8;
+      color: #020617;
+      align-self: flex-end;
+    }
+
+    .chat-input {
+      display: flex;
+      padding: 10px;
+      background: #1e293b;
+    }
+
+    .chat-input input {
+      flex: 1;
+      padding: 10px;
+      border-radius: 6px;
+      border: none;
+      outline: none;
+    }
+
+    .chat-input button {
+      margin-left: 8px;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 6px;
+      background: #38bdf8;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="chat-box">
+  <div class="chat-header">Chat with Alex</div>
+
+  <div class="chat-body">
+    <div class="msg left">Hey! How are you?</div>
+    <div class="msg right">I'm good 😄 What about you?</div>
+    <div class="msg left">Doing great!</div>
+  </div>
+
+  <div class="chat-input">
+    <input type="text" placeholder="Type a message..." />
+    <button>Send</button>
+  </div>
+</div>
+
+</body>
+</html>
+
